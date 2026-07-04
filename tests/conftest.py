@@ -20,9 +20,7 @@ def auth_token(api_client: BookingClient) -> str:
     return auth_data.token
 
 @pytest.fixture(scope="function")
-def created_booking(
-    api_client: BookingClient, auth_token: str
-) -> Generator[Tuple[int, Booking], None, None]:
+def created_booking(api_client: BookingClient, auth_token: str) -> Generator[Tuple[int, Booking], None, None]:
     """Создаёт новое бронирование перед тестом и удаляет его после."""
     new_booking = generate_booking()
     response = api_client.create_booking(new_booking)
