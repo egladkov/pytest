@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# PyCharm / IDEs
+.idea/
+.vscode/
+
+# Testing & Reports
+.pytest_cache/
+allure-results/
+allure-report/
+.coverage
+htmlcov/
+.cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment files
+.env
